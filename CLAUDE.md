@@ -7,7 +7,8 @@ Construir una serie de tutoriales en YouTube que reproduzca y **supere** [kavan0
 - **Visualmente espectacular**: Doppler relativista, blackbody temperature mapping en el disco, disco volumétrico, post-process (bloom + ACES + skybox)
 - **Técnicamente superior**: paso adaptativo RKF45, ocupancia tuneada, FP32 nativo, profiling con Nsight Compute
 
-**Reference repo (kavan010 original)**: `/Users/maxgalindo/max/projects/physics/black_hole/`
+**Repo nuevo (este proyecto, port a CUDA)**: `/Users/maxgalindo/max/projects/physics/black_hole/`
+**Reference repo (kavan010 original)**: `/Users/maxgalindo/max/projects/physics/black_hole_tut/`
 Files clave para referencia: `geodesic.comp` (compute shader a portar), `black_hole.cpp` (host driver), `2D_lensing.cpp` (versión 2D).
 
 ---
@@ -92,7 +93,7 @@ Razón de separar: simplifica los primeros episodios, evita el problema de X11 s
 ## Repo Layout
 
 ```
-black_hole_tut/
+black_hole/              # root del repo nuevo (CUDA)
 ├── CMakeLists.txt
 ├── README.md            # outline público para viewers
 ├── CLAUDE.md            # este archivo (interno, project context)
@@ -147,7 +148,7 @@ black_hole_tut/
 
 ## Reference Material
 
-- Original repo: `/Users/maxgalindo/max/projects/physics/black_hole/`
+- Original repo (referencia kavan010): `/Users/maxgalindo/max/projects/physics/black_hole_tut/`
 - Global CUDA rules: `~/.claude/rules/cuda/coding-style.md`
 - Skill: `cuda-kernel-optimization` (memoria, occupancy, profiling)
 - Paper visual reference: Interstellar (2014) DNGR renderer paper for Doppler/blackbody approach
